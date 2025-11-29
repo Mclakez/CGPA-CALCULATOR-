@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CGPA Calculator</title>
+  <link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#007bff">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js"></script>
+  
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>GPA Calculator</h1>
+
+    <div id="courses"></div>
+
+    <button id="add-btn" class="btn primary">+ Add Course</button>
+    <button id="calc-btn" class="btn success">Calculate CGPA</button>
+
+    <div id="result-container" class="result-container hidden"></div>
+  </div>
+
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker
+        .register("sw.js")
+        .then(() => console.log("Service Worker registered"))
+        .catch(err => console.log("SW registration failed:", err));
+    });
+  }
+</script>
+</body>
+</html>

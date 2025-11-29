@@ -1,0 +1,21 @@
+{
+  "name": "CGPA Calculator",
+  "short_name": "CGPA Calc",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff",
+  "description": "A simple mobile-friendly CGPA calculator.",
+  "icons": [
+    {
+      "src": "icons/icon-1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
